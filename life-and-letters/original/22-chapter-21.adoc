@@ -24,7 +24,7 @@ Owing to fogs in the Ohio river,
 the travellers did not reach Cincinnati until Fifth-day morning.
 
 They were in season to attend the usual week-day meeting there,
-which was a labourious time.
+which was a laborious time.
 Thomas Kite says: "`William Evans had very close and suitable service; and after him,
 something fell to my lot.`"
 "`Our kind, young friend, James Taylor,
@@ -133,7 +133,7 @@ Here they drink the water of the river.
 I do not regret, however, having come on this journey.
 I have felt as if I have been in my proper place.
 There is much to deplore in the situation of our Society in this wide-spread region,
-and many trials seem in store for the faithful members; yet merciful,
+and many trials seem in store for the faithful members; yet merciful
 lovingkindness was near, at times, during their Annual Assembly,
 and best help seemed offered to them.
 One cause of sorrow to me,
@@ -155,7 +155,7 @@ part which announced dear aunt Sarah`'s death.^
 footnote:[Sarah Hayes, a valuable elder of Fallowfield Monthly Meeting,
 and sister of Thomas Kite`'s mother.
 Her death occurred Ninth month 16th, 1843.]
-But I trust her end was peace.`"
+But I trust her end was peace.
 
 --
 
@@ -276,7 +276,7 @@ In the meeting for worship, preceding the latter, I was enabled to preach the Go
 commencing with the words of our Saviour to Nicodemus,
 "`The wind bloweth where it listeth, and thou hearest the sound thereof,
 but canst not tell whence it cometh and whither it goeth;
-so is every one that is born of the Spirit.`'
+so is every one that is born of the Spirit.`"
 
 Eleventh month 1st. Fourth-day.
 Went with my wife to Germantown, to attend the funeral of my aged relative, Lydia Jones.
@@ -337,7 +337,7 @@ The occurrences at Westtown strikingly illustrate the uncertainty of temporal th
 the school opened under favourable auspices and looked smiling; in a few days,
 indisposition was common with teachers and scholars, and since,
 a few cases of a dreadful disease +++[+++scarlet fever]
-has appeared.
+have appeared.
 But however changeable the events which happened in our lot, the Lord reigneth,
 and in his boundless goodness He can bless every dispensation to his dear children,
 and will do it,
@@ -383,7 +383,7 @@ on each occasion to the relief of my mind.
 My concern of the morning was of a more general nature;
 in the afternoon a tried and afflicted state was much before me;
 such were encouraged to trust in the Lord;
-and the passage from one of the Apochryphal books was rehearsed,
+and the passage from one of the Apocryphal books was rehearsed,
 '`Look at the generations of old, and see,
 did ever any trust in the Lord and was confounded?
 or did any abide in his fear and was forsaken?
@@ -505,7 +505,7 @@ a sweet solemnity prevailed, and our friend, Elizabeth Evans, ministered accepta
 after which I revived the case of the disciples, when they were assembled,
 the doors being shut, for fear of the Jews.
 It is recorded, '`that then came Jesus and stood in the midst, and saith unto them,
-Peace be unto you; and when He had so said, He showed them his hands and his side.
+Peace be unto you; and when He had so said, He showed them his hands and his side.`'
 
 2nd. Third-day.
 At the North Meeting, where was a marriage.
@@ -544,7 +544,7 @@ While ye have the light, believe in the light, that ye may be the children of th
 I have been pleasantly engaged today.
 John Jones`' legacy was divided amongst the members of the school corporation,
 to distribute to necessitous individuals.
-I obtained some for thy aunt Mary`'s friend, Ann Dowry, for Susan K., E. H.,
+I obtained some for thy aunt Mary`'s friend, Ann Lowry, for Susan K., E. H.,
 thy grandmother`'s acquaintance, R. Y., and divers others.
 
 --
@@ -564,7 +564,7 @@ My desire for thee, as for myself is, that as we grow in years,
 we may experience a greater willingness to bear the cross of our Holy Redeemer,
 and become qualified by experience to say, with a devoted follower of the Lord Jesus,
 "`I am crucified with Christ, nevertheless I live; yet, not I, but Christ liveth in me;
-and the life which I now live in the flesh, is by faith in the Son of man, who loved me,
+and the life which I now live in the flesh, is by faith in the Son of God, who loved me,
 and gave himself for me.`"
 
 --
@@ -623,7 +623,7 @@ and I was enabled to minister, to my comfort, to some present,
 who were no strangers to hidden exercises and baptisms unto death.
 
 28th. First-day.
-The states were respectively addressed of such as such
+The states were respectively addressed of such
 as think themselves rich whilst they are poor,
 being destitute of the true riches; and of such as feel themselves poor,
 yet being the Lord`'s poor, and trusting in Him, may be considered to be rich in faith,
@@ -712,7 +712,7 @@ in which I was concerned to address them on the afflicting occasion.
 
 Third month 1st. Sixth-day.
 Set out on my visit to the meetings of Salem Quarter,
-accompanied by my kinsman James E. Greeves.
+accompanied by my kinsman James R. Greeves.
 Lodged at George Mickle`'s, near Woodbury.
 Previous to leaving the family, the next morning,
 (2nd,) a religious opportunity took place,
@@ -959,7 +959,7 @@ The invalid that day, after a hard spell of coughing,
 said, "`It will take more than pure air to cure that cough.`"
 
 About the middle of the Fifth month, Thomas Kite visited his sick daughter,
-and attended Cain Quarterly Meeting.
+and attended Caln Quarterly Meeting.
 Fifth month 24th he writes to his daughter Rebecca:]
 
 [.embedded-content-document.letter]
@@ -1125,11 +1125,11 @@ I have watched her now week after week, and my mind but strengthens in the belie
 that ere very long we will have to part with one whose uniform
 kindness and loveliness has closely entwined her round our hearts.
 On Seventh-day she said, alluding to the time when I should no longer have a sister,
-'`I could remember how much we had loved each other and had enjoyed being together.
+"`I could remember how much we had loved each other and had enjoyed being together.`"
 She had not indulged herself with thinking that
 we should recognize our friends in another world;
 she thought that would be a matter of little moment if she could only
-be found worthy to obtain the lowest seat in the Heavenly Kingdom.`"
+be found worthy to obtain the lowest seat in the Heavenly Kingdom.
 
 --
 
@@ -1633,7 +1633,6 @@ Thomas Kite to his son Thomas.
 [.signed-section-context-open]
 Ninth month 16th.
 
-We are about in usual health, excepting your sister Susanna, who gradually declines.
 We are about in usual health, excepting thy sister Susanna, who gradually declines.
 Her limbs now swell towards night, but the swelling abates by morning.
 Water also appears to accumulate on her chest.
@@ -1679,7 +1678,7 @@ The following account was penned by one present at the close and funeral:]
 [.embedded-content-document.letter]
 --
 
-"`It was my privilege to witness the closing scene,
+It was my privilege to witness the closing scene,
 and it was the first time I had ever been present on such an occasion.
 Half propped up in bed, she gently drew her breath at short intervals, until all ceased.
 A solemn silence prevailed over the room,
@@ -1705,12 +1704,12 @@ she was what she was.
 
 The sentences which follow, are believed to be nearly as they were uttered:
 
-"`There is now no condemnation to them which are in Christ Jesus,
+"`'`There is now no condemnation to them which are in Christ Jesus,
 who walk not after the flesh, but after the Spirit;
 for the law of the spirit of life in Christ Jesus hath
 made me free from the law of sin and death.`'
 '`Blessed are the dead who die in the Lord from henceforth; yea, saith the Spirit,
-that they may rest from their labours; and their works do follow them.
+that they may rest from their labours; and their works do follow them.`'
 Some experience their sins to go beforehand to judgment, and some they follow after.
 What a blessed thing to know, a going beforehand to judgment!
 That this was the experience of this, my firstborn and precious child,
@@ -1836,7 +1835,7 @@ in her chamber a few days before;
 and how truly she felt herself '`a poor creature`' as he expressed it.
 But she could say she loved the Truth, and desired to do nothing against it, adding,
 '`How consoling the language,
-that '`he believed the angel of the Lord`'s presence would attend,
+that he believed the angel of the Lord`'s presence would attend,
 and convey me safely through the dark valley.`'
 
 She several times quoted the language of Job,
@@ -1939,7 +1938,7 @@ After the reading, father spoke very sweetly from the text,
 He alluded to the love which united us as a family,
 and then very feelingly to our recent bereavement, saying, '`My dear friends,
 I have every proof which my heart could desire,
-that the change was a happy one to the dear deceased.`'
+that the change was a happy one to the dear deceased.`'`"
 
 In the same letter addressed to her brother Thomas, she says:]
 
@@ -1947,7 +1946,7 @@ In the same letter addressed to her brother Thomas, she says:]
 --
 
 Hast thou ever looked back over those who have been taken from us,
-and felt thankful in believing that so many of them were prepared for the final change.
+and felt thankful in believing that so many of them were prepared for the final change?
 Our eminently gifted grandmother +++[+++Edith Sharpless]
 we never knew, and our worthy grandfather +++[+++Joshua Sharpless]
 had so far passed his prime, that we could not appreciate the vigor of his early days,
@@ -1981,7 +1980,7 @@ and we trust have all been ready.
 
 --
 
-+++[+++Tenth mouth.
++++[+++Tenth month.
 In a letter from Rebecca Kite to her brother Thomas,
 is some further information relative to Thomas Kite`'s movements this week.
 Of the Fifth-day, at Westtown, she says:]
@@ -2049,7 +2048,7 @@ Thomas Kite to his daughter Rebecca.
 [.signed-section-context-open]
 Eleventh month 22nd.
 
-I had occasion to call last evening at William Evan`'s,
+I had occasion to call last evening at William Evans`',
 and there found Elizabeth Pitfield, Elizabeth Pearson, Joseph Snowdon,
 Charles Williams and others.
 The covering of silent solemnity was spread over us,
